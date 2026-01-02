@@ -45,9 +45,10 @@ export function getValueColor(value: number | null): string {
   return value >= 0 ? 'text-positive' : 'text-negative'
 }
 
-// Validate ticker symbol
+// Validate ticker symbol (supports US tickers and Indian .NS/.BO suffixes)
 export function isValidTicker(ticker: string): boolean {
-  return /^[A-Z]{1,5}$/.test(ticker.toUpperCase())
+  // Allow formats: AAPL, RELIANCE.NS, TCS.BO, etc.
+  return /^[A-Z]{1,20}(\.[A-Z]{1,3})?$/.test(ticker.toUpperCase())
 }
 
 // Debounce function

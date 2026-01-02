@@ -27,7 +27,7 @@ export default function AddCompanyForm({ onSubmit, onCancel }: AddCompanyFormPro
     }
 
     if (!isValidTicker(upperTicker)) {
-      setError('Invalid ticker symbol (1-5 letters)')
+      setError('Invalid ticker symbol. Use formats like AAPL, RELIANCE.NS, TCS.BO')
       return
     }
 
@@ -58,8 +58,7 @@ export default function AddCompanyForm({ onSubmit, onCancel }: AddCompanyFormPro
         label="Ticker Symbol"
         value={ticker}
         onChange={(e) => setTicker(e.target.value.toUpperCase())}
-        placeholder="e.g., AAPL"
-        maxLength={5}
+        placeholder="e.g., AAPL or RELIANCE.NS"
         required
       />
 
