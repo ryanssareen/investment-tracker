@@ -1,0 +1,39 @@
+{
+  "styleChanged": false,
+  "anchorUsed": false,
+  "anchorReason": "not_provided",
+  "keyedBy": "renderHashes",
+  "unchanged": [],
+  "changed": [],
+  "added": [
+    "Button",
+    "Card",
+    "EmptyState",
+    "ErrorMessage",
+    "Input",
+    "Loading",
+    "LoadingScreen",
+    "Modal",
+    "Tabs"
+  ],
+  "removed": [],
+  "renderChurned": [],
+  "upload": {
+    "any": true,
+    "components": [
+      "Button",
+      "Card",
+      "EmptyState",
+      "ErrorMessage",
+      "Input",
+      "Loading",
+      "LoadingScreen",
+      "Modal",
+      "Tabs"
+    ],
+    "deletePaths": [],
+    "bundle": true,
+    "styling": true,
+    "aux": true
+  }
+}

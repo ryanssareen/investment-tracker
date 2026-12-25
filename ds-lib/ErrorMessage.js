@@ -1,0 +1,7 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export default function ErrorMessage({ title = 'Error', message, onRetry, className = '', }) {
+    return (_jsx("div", { className: `bg-red-500/10 border border-red-500/20 rounded-lg p-4 ${className}`, children: _jsxs("div", { className: "flex items-start gap-3", children: [_jsx("div", { className: "flex-shrink-0", children: _jsx("svg", { className: "w-5 h-5 text-red-400", fill: "none", stroke: "currentColor", viewBox: "0 0 24 24", children: _jsx("path", { strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: 2, d: "M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" }) }) }), _jsxs("div", { className: "flex-1", children: [_jsx("h3", { className: "text-sm font-medium text-red-400", children: title }), _jsx("p", { className: "mt-1 text-sm text-red-300/80", children: message }), onRetry && (_jsx("button", { onClick: onRetry, className: "mt-3 text-sm font-medium text-red-400 hover:text-red-300 transition-colors", children: "Try again" }))] })] }) }));
+}
+export function EmptyState({ icon, title, description, action, className = '', }) {
+    return (_jsxs("div", { className: `text-center py-12 ${className}`, children: [icon && (_jsx("div", { className: "w-12 h-12 mx-auto mb-4 text-slate-500", children: icon })), _jsx("h3", { className: "text-lg font-medium text-slate-300 mb-1", children: title }), description && (_jsx("p", { className: "text-slate-500 max-w-sm mx-auto", children: description })), action && _jsx("div", { className: "mt-6", children: action })] }));
+}

@@ -1,0 +1,22 @@
+{
+  "pkg": "investment-tracker",
+  "globalName": "InvestmentTracker",
+  "shape": "package",
+  "projectId": "b6045911-428a-4416-882c-21d47122c3f1",
+  "buildCmd": "bash .design-sync/build-ds.sh",
+  "cssEntry": "ds.css",
+  "readmeHeader": ".design-sync/conventions.md",
+  "componentSrcMap": {
+    "CardHeader": null,
+    "CardTitle": null,
+    "CardDescription": null,
+    "CardContent": null,
+    "TabsList": null,
+    "TabsTrigger": null,
+    "TabsContent": null
+  },
+  "overrides": {
+    "Modal": { "cardMode": "single", "viewport": "480x440" },
+    "LoadingScreen": { "cardMode": "single", "viewport": "480x360" }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "global": "InvestmentTracker",
+  "pkg": "investment-tracker",
+  "pkgDir": "/Users/ryan/Desktop/investment-tracker/ds-lib",
+  "extraEntries": [],
+  "exported": [
+    "Button",
+    "Card",
+    "CardContent",
+    "CardDescription",
+    "CardHeader",
+    "CardTitle",
+    "EmptyState",
+    "ErrorMessage",
+    "Input",
+    "Loading",
+    "LoadingScreen",
+    "Modal",
+    "Tabs",
+    "TabsContent",
+    "TabsList",
+    "TabsTrigger"
+  ],
+  "storybookStatic": null,
+  "keyRecipe": 7,
+  "cfgSliceGlobal": "a139d95ad8ab0a8ba08b44a258c54602e36090304087f48fe923c61aa5a8ae08",
+  "components": [
+    {
+      "name": "Button",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "20316fead6b978e8",
+      "cfgSlice": "5ff899b099eb6923833804cda955efdd69101524bec86f67dac5537cd81802e8",
+      "stories": []
+    },
+    {
+      "name": "Card",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "069036ddcd3c74dc",
+      "cfgSlice": "5ff899b099eb6923833804cda955efdd69101524bec86f67dac5537cd81802e8",
+      "stories": []
+    },
+    {
+      "name": "EmptyState",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "9892f9332142d0b6",
+      "cfgSlice": "5ff899b099eb6923833804cda955efdd69101524bec86f67dac5537cd81802e8",
+      "stories": []
+    },
+    {
+      "name": "ErrorMessage",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "145817c8c64c1272",
+      "cfgSlice": "5ff899b099eb6923833804cda955efdd69101524bec86f67dac5537cd81802e8",
+      "stories": []
+    },
+    {
+      "name": "Input",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "776e120db36ea17e",
+      "cfgSlice": "5ff899b099eb6923833804cda955efdd69101524bec86f67dac5537cd81802e8",
+      "stories": []
+    },
+    {
+      "name": "Loading",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "bc1c62463b782673",
+      "cfgSlice": "5ff899b099eb6923833804cda955efdd69101524bec86f67dac5537cd81802e8",
+      "stories": []
+    },
+    {
+      "name": "LoadingScreen",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "ed1875b8202f2295",
+      "cfgSlice": "71521be0db3ab63f539f0966dc3fe316e8d18a9268b8cde12bcda4632106032d",
+      "stories": []
+    },
+    {
+      "name": "Modal",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "9490af0941b2cc32",
+      "cfgSlice": "3c4490fcee670a36d1350f0f464453080e83999d7a451bacf930326195bdf45e",
+      "stories": []
+    },
+    {
+      "name": "Tabs",
+      "group": "general",
+      "srcSha": null,
+      "sourceKey": "b61b47d9d69bfcc9",
+      "cfgSlice": "5ff899b099eb6923833804cda955efdd69101524bec86f67dac5537cd81802e8",
+      "stories": []
+    }
+  ]
+}
